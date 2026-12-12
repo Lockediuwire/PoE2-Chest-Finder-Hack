@@ -1,8 +1,8 @@
-# PoE2 Chest Finder Hack
+# Path of Exile 2 Chest Finder Hack
 
 Download: soon
 
-Chest and strongbox finder for PoE2.
+Chest and strongbox finder for Path of Exile 2.
 
 Marks strongboxes, chests and breach hands through walls, range 1400.
 
